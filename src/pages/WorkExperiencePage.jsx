@@ -2,15 +2,27 @@ import WorkExperienceCard from '../components/WorkExperienceCard.jsx'
 
 const experiences = [
   {
+    company: 'Javian Oy Ab',
+    role: `Software Developer`,
+    period: 'Nov 2026 - Present',
+    description: `Continued working on the development, maintenance, and deployment of the trailer sales tool.`
+  },
+  {
     company: 'Visma Aquila Oy',
     role: `Master's Thesis Worker`,
-    period: 'Oct 2025 - Present',
-    description: `Currently writing my Master's Thesis for the company.`
+    period: 'Oct 2025 - Nov 2026',
+    description: `Completed my Master's thesis in collaboration with the company with the topic of accessibility in IT system design.`
+  },
+  {
+    company: 'Wärtsilä Oyj Abp',
+    role: `Operations Management Processes and Tools - Summer Trainee`,
+    period: 'May 2026 - Sep 2026',
+    description: `Took responsibility for maintaining and further developing several RPA solutions used in marine fluid report processing.`
   },
   {
     company: 'Javian Oy Ab',
     role: 'Software Developer - Part-time',
-    period: 'Aug 2025 - Present',
+    period: 'Aug 2025 - Apr 2026',
     description: `I have continued working part-time on the deployment of the sales tool and supporting other IT tasks based on the company's needs.`
   },
   {

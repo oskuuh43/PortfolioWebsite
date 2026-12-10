@@ -3,7 +3,7 @@ export default function OtherInfoPage() {
     {
       degree: "Master of Science, Computer Engineering",
       institution: "Åbo Akademi University",
-      period: "Aug 2024 - Present",
+      period: "Aug 2024 - Dec 2026",
     },
     {
       degree: "Bachelor of Science, Computer Engineering",

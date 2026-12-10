@@ -7,7 +7,7 @@ export default function Navbar() {
         
         {/* Title */}
         <Link to="/" className="hover:text-indigo-300 transition">
-          My Portfolio
+          Oskar Sundforrs
         </Link>
 
         {/* Navigation Links */}

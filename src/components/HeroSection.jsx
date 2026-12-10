@@ -8,7 +8,7 @@ export default function HeroSection() {
       />
       <h1 className="text-5xl font-bold mb-4">Oskar Sundfors</h1>
       <p className="text-xl text-gray-300">
-        A Software Engineer currently finalizing my Master's Degree in Computer Engineering
+        Software Developer | M.Sc. in Computer Engineering
       </p>
     </section>
   )

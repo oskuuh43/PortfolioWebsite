@@ -2,6 +2,14 @@ import ProjectCard from '../components/ProjectCard.jsx'
 
 const projects = [
   {
+    title: 'Readflow',
+    description: `Readflow is an Android EPUB reader that offers an alternative to traditional page-based reading through continuous scrolling.
+    Designed with reading comfort in mind, the application provides customizable typography and multiple reading themes to create a more flexible reading experience.`,
+    tech: ['Kotlin', 'Jetpack Compose', 'Material Design 3', 'Readium'],
+    githubLink: 'https://github.com/oskuuh43/Readflow',
+    liveLink: 'https://github.com/oskuuh43/Readflow/releases/tag/v1.0.0',
+  },
+  {
     title: 'BudgetBarshelf',
     description: `BudgetBarshelf is a desktop application designed to help users compare alcoholic beverages sold by the Finnish state-owned liquor store, Alko.
      The application provides an "all in one" platform for browsing products by value and community ratings,
